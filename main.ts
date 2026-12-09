@@ -6,7 +6,7 @@ import { join } from "node:path";
 // Deterministic: the same line on every run — no randomness, no clock, no I/O beyond the output file.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const line =
-  "refactor: rename one helper (214 files, all load-bearing, CI green, reviewer hasn't replied since Tuesday)";
+  "refactor: just rename one helper (214 files touched, all load-bearing, CI green, reviewer MIA since Tuesday)";
 
 mkdirSync(outDir, { recursive: true });
 // Clear the output dir contents only; never remove the dir itself.
